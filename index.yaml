@@ -1,0 +1,268 @@
+apiVersion: v1
+entries:
+  dev-extension:
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: 'A Releases page shows each Rancher release step by
+        step; Start doc drafts the docs of a Harvester or Longhorn issue; in My Work
+        the workspace badge opens its workspace and repo: matches exactly.'
+    apiVersion: v2
+    appVersion: 0.3.87614
+    created: "2026-12-04T22:49:26.583645306Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: df084c67b70fa2874b127fc51c89f681ac13b05b76e2977705c285e88db50231
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87614.tgz
+    version: 0.3.87614
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: 'Dev 0.3.880 to 0.3.884 merged in: installing from GitHub
+        works on Rancher v2.16, Workbench signs you out when your Rancher session
+        ends, notifications can be dismissed, and conversations open at once.'
+    apiVersion: v2
+    appVersion: 0.3.87613
+    created: "2026-12-04T22:49:26.583327681Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 8dccbe82a98a64018ac2c9997b68aa51dd06d48c79999dd61abd105f5875b53d
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87613.tgz
+    version: 0.3.87613
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: Conversation tabs scroll sideways and keep the open
+        conversation in view, and a guided tour can now play on a workspace page.
+    apiVersion: v2
+    appVersion: 0.3.87612
+    created: "2026-12-04T22:49:26.582962598Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 4a3650212ffad28fbd567629fa10f7ea17263cc20d1c9a25bad8242e83c7f72d
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87612.tgz
+    version: 0.3.87612
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: The Workbench menu's button pulses too while What's
+        new has a tour you have not played.
+    apiVersion: v2
+    appVersion: 0.3.87611
+    created: "2026-12-04T22:49:26.582616598Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 86aba1dfd87cdfdfbd7d5bdf4a088f97b1e4533def856b443ceaec5995cdb5e7
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87611.tgz
+    version: 0.3.87611
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: What's new says New, and pulses in the Workbench menu,
+        until you have played this version's tour.
+    apiVersion: v2
+    appVersion: 0.3.87610
+    created: "2026-12-04T22:49:26.58230664Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 98d3fc2c35f555bb10843685247e80fb08402c7fd2d6be124ab63d0e053a5d71
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87610.tgz
+    version: 0.3.87610
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: In How it works, a skill's words that were cut short
+        now end at a whole word.
+    apiVersion: v2
+    appVersion: 0.3.87609
+    created: "2026-12-04T22:49:26.581941306Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 91437d4a05d42c64ae332bfc27d153c04c19d041b28478610f6e8e903faf73c4
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87609.tgz
+    version: 0.3.87609
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: What's new plays in every tab, and Current Live changes,
+        in a Live tab only, makes and plays the tour of the Live build.
+    apiVersion: v2
+    appVersion: 0.3.87608
+    created: "2026-12-04T22:49:26.581610348Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: b2e796a01cf899a7a590cbb2d4d8affa1cabf93fd269fae5550f1fd92806b5c4
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87608.tgz
+    version: 0.3.87608
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: 'Guided tours is now What''s new: the tour of what this
+        version changed, for everyone, and for an admin the tour of the Live build.'
+    apiVersion: v2
+    appVersion: 0.3.87607
+    created: "2026-12-04T22:49:26.581288681Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 59936abeb2e8cd72d2da294263982b7142d8c8458a1ab538394e479b708f8879
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87607.tgz
+    version: 0.3.87607
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: 'Guided tours: the Workbench menu lists this Rancher''s
+        tours and plays them over the real page, and an admin can ask the Live workspace''s
+        agent for a tour of what Live changed.'
+    apiVersion: v2
+    appVersion: 0.3.87606
+    created: "2026-12-04T22:49:26.58097989Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 140c00c3f8d9ad5492fca541bf0858ec03eeee5a307cc57dead414390b391f75
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87606.tgz
+    version: 0.3.87606
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Workbench
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/rancher-version: '>= 2.10.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 5.0.0'
+      dev.rancher.io/agent-boot: 784e4c497b803d4d
+      dev.rancher.io/summary: How it works, on My Work and in each fix or review workspace,
+        shows step by step how a fix or a review is made, which skills it follows,
+        and the proof each one leaves.
+    apiVersion: v2
+    appVersion: 0.3.87605
+    created: "2026-12-04T22:49:26.580669681Z"
+    description: Fix issues and review pull requests in workspaces with coding agents.
+      Needs a single-node Rancher and an administrator; Workbench checks your cluster
+      before it installs anything.
+    digest: 8a228485751b17574150c62fa9c1e964ff7d7313b9a8bc265ab0f24b38278e47
+    icon: http://10.43.200.80/icon.svg
+    name: dev-extension
+    type: application
+    urls:
+    - assets/dev-extension/dev-extension-0.3.87605.tgz
+    version: 0.3.87605
+generated: "2026-12-04T22:49:26.57930664Z"
