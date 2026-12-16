@@ -9,6 +9,11 @@ export interface ReleaseNote {
 /** The newest releases' summaries, newest first, this bundle's own first. */
 export const RELEASE_NOTES: ReleaseNote[] = [
   {
+    "version": "0.3.100801",
+    "date": "2026-12-16",
+    "summary": "Dev 0.3.986 to 0.3.1008 merged in: new conversations open as a chat, with live tool calls and a Terminal view, and each still keeps the Claude connection it started on."
+  },
+  {
     "version": "0.3.98503",
     "date": "2026-12-16",
     "summary": "Fixes under the hood; nothing looks different."
@@ -152,11 +157,6 @@ export const RELEASE_NOTES: ReleaseNote[] = [
     "version": "0.3.998",
     "date": "2026-12-16",
     "summary": "Acknowledged structured chat turns immediately so pending messages clear right away, hid the Terminal toggle on structured chats, and fixed stale CLI records on reused conversation IDs."
-  },
-  {
-    "version": "0.3.997",
-    "date": "2026-12-16",
-    "summary": "Marked idle structured conversations as started instead of unopened and treated running conversations as live in workspace rails so workspace chats open immediately."
   }
 ];
 

@@ -1,1 +1,1 @@
-0.3.98503	19c4e946b44b0aed	Fixes under the hood; nothing looks different.
+0.3.100801	19c4e946b44b0aed	Dev 0.3.986 to 0.3.1008 merged in: new conversations open as a chat, with live tool calls and a Terminal view, and each still keeps the Claude connection it started on.
