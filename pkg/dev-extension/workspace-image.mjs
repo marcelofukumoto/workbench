@@ -91,7 +91,7 @@ export const WORKSPACE_IMAGE_PLATFORM = 'linux/amd64';
  * the workspace as before: root, the whole trees root mounted, and the toolbelt installed at boot. Once it names an
  * image, they render the uid 1000 pod on per-tree mounts (P1.9b with P1.12b), so each workspace pod restarts once.
  */
-export const WORKSPACE_IMAGE_RELEASED = '';
+export const WORKSPACE_IMAGE_RELEASED = 'dev-extension.local/workspace:35b2c5b20a2bbbfb';
 
 /** The name an image built for a node's own containerd (the test site, decision 8 b) carries, tagged by its hash. */
 export const WORKSPACE_IMAGE_LOCAL_NAME = 'dev-extension.local/workspace';

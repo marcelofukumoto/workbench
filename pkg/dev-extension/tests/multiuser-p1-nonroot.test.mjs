@@ -11,7 +11,7 @@ import { spawnSync } from 'node:child_process';
 import {
   appsFromSource, renderApp, podOf, read, RELEASED,
 } from './multiuser-p1-templates.mjs';
-import { WORKSPACE_IMAGE_RELEASED } from '../workspace-image.mjs';
+import { WORKSPACE_IMAGE_RELEASED, workspaceImageHash, workspaceImageLocalRef } from '../workspace-image.mjs';
 
 const APPS = appsFromSource();
 const WORKSPACES = ['lteWorkspaceApp', 'rancherWorkspaceApp'];
@@ -88,8 +88,12 @@ test('tree-owner: root with the four capabilities it uses, once per tree, and th
   assert.match(scriptOf(podOf(renderApp(APPS.rancherWorkspaceApp(RELEASED))).initContainers[0]), /mkdir -p \$WS\/\.home \$WS\/artifacts \$WS\/\.a11y\/opt \$WS\/\.a11y\/init/);
 });
 
-test('with no image named the templates are the root ones, so a release without an image restarts no workspace pod', () => {
-  assert.equal(WORKSPACE_IMAGE_RELEASED, '', 'only the release Job writes an image into the shipped source');
+test('with no image named the templates are the root ones, so a release without an image restarts no workspace pod', async() => {
+  // Since 2026-12-16 the Workbench (our fork) ships the image it imported into its own Rancher's node (decision 8 b),
+  // named as scripts/test-site.sh --use-image names one: the local name and this description's hash. Its releases run
+  // from a Mac, not the release Job, so this is the line's only writer; a description that moves the hash fails here
+  // until that image is built and imported again, and a merge that puts '' back would put the root pods back.
+  assert.equal(WORKSPACE_IMAGE_RELEASED, workspaceImageLocalRef(await workspaceImageHash()), 'the Workbench ships the image its node has');
   for (const name of WORKSPACES) {
     assert.deepEqual(APPS[name](''), APPS[name](), name);
     const pod = podOf(renderApp(APPS[name]('')));
@@ -107,7 +111,8 @@ test('workspace-image.mjs has the one line the release Job rewrites, in the form
   const source = read('workspace-image.mjs');
   const runner = read('dev-api/release-runner.mjs');
 
-  assert.match(source, /^export const WORKSPACE_IMAGE_RELEASED = '';$/m);
+  // Any image in it since 2026-12-16 (our fork names one, above): the form is what the sed needs, `'[^']*'`.
+  assert.match(source, /^export const WORKSPACE_IMAGE_RELEASED = '[^']*';$/m);
   assert.equal(source.match(/^export const WORKSPACE_IMAGE_RELEASED = /gm).length, 1);
   assert.match(runner, /RELEASE_RUNNER_IMAGE_CONSTANT = 'WORKSPACE_IMAGE_RELEASED'/);
   // Both templates take it from there.
