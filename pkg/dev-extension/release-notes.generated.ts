@@ -99,6 +99,31 @@ export const RELEASE_NOTES: ReleaseNote[] = [
     "summary": "The same as 0.3.876, built from our own copy of Dev; nothing looks different."
   },
   {
+    "version": "0.3.1008",
+    "date": "2026-12-16",
+    "summary": "Shrunk the agent seed bundle by stripping comments from the new adapter modules so updates roll into the agent pod reliably under the 1 MB request limit."
+  },
+  {
+    "version": "0.3.1007",
+    "date": "2026-12-16",
+    "summary": "Shrunk the agent seed bundle by stripping comments from its scripts so updates roll into the agent pod reliably under the 1 MB request limit."
+  },
+  {
+    "version": "0.3.1006",
+    "date": "2026-12-16",
+    "summary": "Persisted structured sessions across restarts with transcript hydration, matched permission and workspace launch flags, and improved live thoughts, tool grouping, and reconnect UX."
+  },
+  {
+    "version": "0.3.1005",
+    "date": "2026-12-16",
+    "summary": "Persisted structured sessions across restarts with transcript hydration, matched permission and workspace launch flags, and improved live thoughts, tool grouping, and reconnect UX."
+  },
+  {
+    "version": "0.3.1004",
+    "date": "2026-12-16",
+    "summary": "Persisted structured sessions across restarts with transcript hydration, matched permission and workspace launch flags, and improved live thoughts, tool grouping, and reconnect UX."
+  },
+  {
     "version": "0.3.1003",
     "date": "2026-12-16",
     "summary": "Persisted structured sessions across restarts with transcript hydration, matched permission and workspace launch flags, and improved live thoughts, tool grouping, and reconnect UX."
@@ -132,31 +157,6 @@ export const RELEASE_NOTES: ReleaseNote[] = [
     "version": "0.3.997",
     "date": "2026-12-16",
     "summary": "Marked idle structured conversations as started instead of unopened and treated running conversations as live in workspace rails so workspace chats open immediately."
-  },
-  {
-    "version": "0.3.996",
-    "date": "2026-12-16",
-    "summary": "Bumped conversation revision when running or resting state changes and refreshed the listing on start so newly started structured chats open immediately."
-  },
-  {
-    "version": "0.3.995",
-    "date": "2026-12-16",
-    "summary": "Ran structured chat agent processes as the workspace user instead of root and derived the CLI type for structured conversations without a terminal record."
-  },
-  {
-    "version": "0.3.994",
-    "date": "2026-12-16",
-    "summary": "Reported active structured chat conversations as running so newly created conversations open directly instead of showing the resting screen."
-  },
-  {
-    "version": "0.3.993",
-    "date": "2026-12-16",
-    "summary": "Enabled structured chat by default for new Antigravity and Claude Code conversations, with a Settings toggle for legacy tmux and full streaming parity."
-  },
-  {
-    "version": "0.3.992",
-    "date": "2026-12-16",
-    "summary": "Enabled structured chat by default for new Antigravity and Claude Code conversations, with a Settings toggle for legacy tmux and full streaming parity."
   }
 ];
 
