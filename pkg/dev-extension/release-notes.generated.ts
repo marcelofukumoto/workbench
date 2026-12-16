@@ -9,6 +9,11 @@ export interface ReleaseNote {
 /** The newest releases' summaries, newest first, this bundle's own first. */
 export const RELEASE_NOTES: ReleaseNote[] = [
   {
+    "version": "0.3.100802",
+    "date": "2026-12-16",
+    "summary": "Workspaces run as an ordinary user on their own volumes, from a workspace image on this Rancher's node; each workspace restarts once onto it when nothing is using it."
+  },
+  {
     "version": "0.3.100801",
     "date": "2026-12-16",
     "summary": "Dev 0.3.986 to 0.3.1008 merged in: new conversations open as a chat, with live tool calls and a Terminal view, and each still keeps the Claude connection it started on."
@@ -152,11 +157,6 @@ export const RELEASE_NOTES: ReleaseNote[] = [
     "version": "0.3.999",
     "date": "2026-12-16",
     "summary": "Improved realtime structured chat streaming (thought deltas, tool calls, live prompts, instant turn acks, no blank placeholders) and hid the Terminal toggle on structured chats."
-  },
-  {
-    "version": "0.3.998",
-    "date": "2026-12-16",
-    "summary": "Acknowledged structured chat turns immediately so pending messages clear right away, hid the Terminal toggle on structured chats, and fixed stale CLI records on reused conversation IDs."
   }
 ];
 

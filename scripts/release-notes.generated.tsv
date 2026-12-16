@@ -1,1 +1,1 @@
-0.3.100801	19c4e946b44b0aed	Dev 0.3.986 to 0.3.1008 merged in: new conversations open as a chat, with live tool calls and a Terminal view, and each still keeps the Claude connection it started on.
+0.3.100802	19c4e946b44b0aed	Workspaces run as an ordinary user on their own volumes, from a workspace image on this Rancher's node; each workspace restarts once onto it when nothing is using it.

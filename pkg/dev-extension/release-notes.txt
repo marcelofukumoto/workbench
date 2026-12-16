@@ -8,6 +8,7 @@
 # Ship adds the new version's line at the top. Then `node scripts/gen-release-notes.mjs` (the tests run --check, and a
 # version without a line fails them, so it is never published). The bundle carries the newest 30; the chart carries
 # its own as an annotation, so Dev can say what a newer version changes before it is installed.
+0.3.100802 2026-12-16 Workspaces run as an ordinary user on their own volumes, from a workspace image on this Rancher's node; each workspace restarts once onto it when nothing is using it.
 0.3.100801 2026-12-16 Dev 0.3.986 to 0.3.1008 merged in: new conversations open as a chat, with live tool calls and a Terminal view, and each still keeps the Claude connection it started on.
 0.3.98503 2026-12-16 Fixes under the hood; nothing looks different.
 0.3.98502 2026-12-15 Workbench can now finish its multi-user update on a Rancher that ran a version from before it: an administrator presses Finish the update, and the existing work stays its owner's.
